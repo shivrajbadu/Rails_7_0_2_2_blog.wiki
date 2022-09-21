@@ -1,4 +1,4 @@
-## About Airbrake Issues Management
+## Introduction
 
 Our Production Airbrake account is integrated with our Github .... repository.
 
@@ -8,7 +8,7 @@ We have new project board called as **Airbrake Issues** where we can find all th
 
 We will use required existing labels for Airbrake tickets as per necessity.
 
-Airbrake Issues Board contains following cards.
+## Cards used inside "Airbrake Issues" Board
 
 1. No Statuses
 
