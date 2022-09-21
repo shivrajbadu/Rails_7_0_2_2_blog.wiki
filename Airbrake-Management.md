@@ -4,9 +4,9 @@ Our Production Airbrake account is integrated with our Github .... repository.
 
 Any new error occurs in Production is caught by the Airbrake and new issue is created there. This issue is seen in the ... repository also with label Airbrake.
 
-We have new project board called as **Airbrake Issues** where we can find all the Errors caught by Airbrake. However, we have to manually assign project to "Airbrake Issues" for newly generated errors.
+We have new project board called as **Airbrake Issues** where we can find all the Errors caught by Airbrake. However, we have to manually assign project to **Airbrake Issues** for newly generated errors.
 
-We will use required existing labels for Airbrakes.
+We will use required existing labels for Airbrake tickets as per necessity.
 
 Airbrake Issues Board contains following cards.
 
