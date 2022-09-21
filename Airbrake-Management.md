@@ -7,19 +7,18 @@ We have new project board called as **Airbrake Issues** where we can find all th
 
 Airbrake Issues Board contains following cards.
 
-0. No Statuses
+1. No Statuses
 
 If we assign to any Airbrake ticket to the "Airbrake Issues" board, it will assign to the No Statuses by default. We can discuss and move it inside ToDo.
 
-
-1. ToDo
+2. ToDo
 
 Tickets that discussed and assign to Dev is moved into ToDo.
 
-2. In Progress
+3. In Progress
 
 Tickets that are in progress.
 
-3. Done
+4. Done
 
 Tickets that are in Done section.
